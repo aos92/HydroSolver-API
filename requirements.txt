@@ -1,0 +1,8 @@
+flask
+flask-restful
+flasgger
+flask-limiter
+jsonschema
+numpy
+PyYAML
+tabulate
